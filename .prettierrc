@@ -9,5 +9,6 @@
   "bracketSpacing": true,
   "bracketSameLine": true,
   "plugins": ["prettier-plugin-tailwindcss"],
-  "tailwindStylesheet": "./src/styles.css"
+  "tailwindStylesheet": "./src/styles.css",
+  "endOfLine": "lf"
 }

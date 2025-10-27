@@ -2,7 +2,7 @@ import { Component, signal } from '@angular/core';
 import { Typography } from './components/DesignSystem/components/basic/typography/typography';
 
 @Component({
-  selector: 'app-root',
+  selector: 'ds-root',
   imports: [Typography],
   templateUrl: './app.html',
   styleUrl: './app.css',

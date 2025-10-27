@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 
 @Component({
-  selector: 'app-link',
+  selector: 'ds-link',
   imports: [],
   templateUrl: './link.html',
   styleUrl: './link.css',
