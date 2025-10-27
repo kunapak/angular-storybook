@@ -1,0 +1,20 @@
+@if (!hasDefaultSlot() && !isHtml()) {
+  @switch (element().component) {
+    @case ('h1') {
+      <h1 [id]="id() ?? uniqueID()" [ngClass]="[filterClassComp()]">{{ text() }}</h1>
+    }
+    @case ('h2') {
+      <h2 [id]="id() ?? uniqueID()">{{ text() }}</h2>
+    }
+    @case ('p') {
+      <p [id]="id() ?? uniqueID()">{{ text() }}</p>
+    }
+    @default {
+      <span [id]="id() ?? uniqueID()">{{ text() }}</span>
+    }
+  }
+}
+
+@if (!hasDefaultSlot() && isHtml()) {
+  <span [innerHTML]="text() | safeHtmlPipe"></span>
+}

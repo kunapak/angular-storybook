@@ -1,11 +1,11 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Typography } from './components/DesignSystem/components/basic/typography/typography';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Typography],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
 export class App {
   protected readonly title = signal('angular20-storybook8-full');
