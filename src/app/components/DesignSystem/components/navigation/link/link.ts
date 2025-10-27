@@ -4,8 +4,6 @@ import { Component } from '@angular/core';
   selector: 'app-link',
   imports: [],
   templateUrl: './link.html',
-  styleUrl: './link.css'
+  styleUrl: './link.css',
 })
-export class Link {
-
-}
+export class Link {}

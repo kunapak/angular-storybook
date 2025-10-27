@@ -1,16 +1,16 @@
 export const variantLinkClasses = {
-	dark: 'link-dark',
-	gray: 'link-gray',
-	primary: 'link-primary',
-	white: 'link-white',
-	danger: 'link-danger',
+  dark: 'link-dark',
+  gray: 'link-gray',
+  primary: 'link-primary',
+  white: 'link-white',
+  danger: 'link-danger',
 };
 export const variantTypographyClasses = {
-	dark: 'typo-dark',
-	primary: 'typo-primary',
-	white: 'typo-white',
-	danger: 'typo-danger',
-	gray: 'typo-gray',
+  dark: 'typo-dark',
+  primary: 'typo-primary',
+  white: 'typo-white',
+  danger: 'typo-danger',
+  gray: 'typo-gray',
 };
 
 // export const sizeLinkClasses = {
