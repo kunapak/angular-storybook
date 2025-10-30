@@ -1,6 +1,5 @@
 import type { Preview } from '@storybook/angular';
 import '../src/assets/css/output.css';
-
 const preview: Preview = {
   parameters: {
     controls: {

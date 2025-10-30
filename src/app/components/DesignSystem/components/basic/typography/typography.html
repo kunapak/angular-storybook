@@ -13,8 +13,8 @@
       <span [id]="id() ?? uniqueID()">{{ text() }}</span>
     }
   }
-}
-
-@if (!hasDefaultSlot() && isHtml()) {
+} @else if (!hasDefaultSlot() && isHtml()) {
   <span [innerHTML]="text() | safeHtmlPipe"></span>
+} @else {
+  <ng-content></ng-content>
 }

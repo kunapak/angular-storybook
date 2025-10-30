@@ -19,7 +19,7 @@ import { SafeHtmlPipePipe } from '../../../pipes/safe-html-pipe-pipe';
   selector: 'ds-typography',
   imports: [CommonModule, SafeHtmlPipePipe],
   templateUrl: './typography.html',
-  styleUrl: './typography.css',
+  // styleUrl: './typography.css',
 })
 export class Typography implements OnInit {
   variantTypographyClassesLocal = variantTypographyClasses;
