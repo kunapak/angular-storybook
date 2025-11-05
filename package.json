@@ -9,6 +9,7 @@
     "test": "ng test",
     "storybook": "ng run angular20-storybook8-full:storybook",
     "build-storybook": "ng run angular20-storybook8-full:build-storybook",
+    "deploy-storybook": "npm run build-storybook && vercel --prod",
     "tailwind-watch": "npx tailwindcss -i ./src/assets/css/main.css -o ./src/assets/css/output.css --watch",
     "lint": "ng lint"
   },
@@ -63,6 +64,7 @@
     "storybook": "^9.1.13",
     "tailwindcss": "^3.4.18",
     "typescript": "~5.9.2",
-    "typescript-eslint": "8.46.1"
+    "typescript-eslint": "8.46.1",
+    "vercel": "^48.7.0"
   }
 }

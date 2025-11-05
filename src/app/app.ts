@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { Typography } from './components/DesignSystem/components/basic/typography/typography';
+import { Icon } from './components/DesignSystem/components/basic/icon/icon';
 
 @Component({
   selector: 'ds-root',
-  imports: [Typography],
+  imports: [Icon],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
