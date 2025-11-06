@@ -1,12 +1,12 @@
 import { CommonModule } from '@angular/common';
 import { ChangeDetectionStrategy, Component, computed, input, output, Signal } from '@angular/core';
-import { IIconColor, IIconSize } from '../../../interfaces/elements';
 import { iconSizeClass, imagenIconSizeClass } from './library';
 import {
   textColorClasses,
-  iconSizeClasses,
   imageColorClassesSvg,
+  iconSizeClasses,
 } from '../../../common/propsStyle';
+import { IIconColor, IIconSize } from '../../../interfaces/elements';
 
 @Component({
   selector: 'ds-icon',
@@ -16,13 +16,12 @@ import {
       <i
         [ngClass]="[
           cssClasses(),
+          iconClasses(),
           iconSizeClass[size()],
           textColorClasses[color()],
-          iconClasses(),
-          iconStyles(),
+          iconStyles() || '',
         ]"
         aria-hidden="true"
-        (click)="handleClick()"
       ></i>
     } @else {
       <img
@@ -35,11 +34,10 @@ import {
         [src]="name()"
         alt="icon image"
         aria-hidden="true"
-        (click)="handleClick()"
       />
     }
   `,
-  styleUrls: ['./icon.css'],
+  styles: ``,
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Icon {

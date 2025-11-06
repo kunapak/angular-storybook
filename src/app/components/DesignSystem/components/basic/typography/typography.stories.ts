@@ -2,7 +2,7 @@ import { Typography } from './typography';
 import type { Meta, StoryObj } from '@storybook/angular';
 
 const meta: Meta<Typography> = {
-  title: 'Typography',
+  title: 'DSTypography',
   component: Typography,
   excludeStories: /.*Data$/,
   tags: ['autodocs'],

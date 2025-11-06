@@ -6,7 +6,8 @@ const meta: Meta<Icon> = {
   component: Icon,
   excludeStories: /.*Data$/,
   tags: ['autodocs'],
-  args: {},
+
+  args: { name: 'plus', color: 'dark' },
   argTypes: {
     name: {
       control: 'text',
@@ -14,12 +15,12 @@ const meta: Meta<Icon> = {
     },
     color: {
       control: 'select',
-      options: ['primary', 'dark', 'danger', 'success'],
-      description: 'Icon borderColor.',
+      options: ['primary', 'dark', 'danger', 'success', 'neutral'],
+      description: 'Icon color.',
     },
     size: {
       control: 'select',
-      options: ['small', 'default', 'medium', 'large'],
+      options: ['small', 'base', 'default', 'medium', 'large', 'xlarge'],
       description: 'Icon size.',
     },
     rotate: {
@@ -55,8 +56,85 @@ export const Src: Story = {
   },
 };
 
-export const ImageIcon: Story = {
+// export const ImageIcon: Story = {
+//   args: {
+//     name: '/images/claveunica-icon.svg',
+//   },
+// };
+
+export const ColorPrimary: Story = {
   args: {
-    name: '/images/claveunica-icon.svg',
+    name: 'star',
+    color: 'primary',
+  },
+};
+
+export const ColorDark: Story = {
+  args: {
+    name: 'star',
+    color: 'dark',
+  },
+};
+
+export const ColorDanger: Story = {
+  args: {
+    name: 'star',
+    color: 'danger',
+  },
+};
+
+export const ColorSuccess: Story = {
+  args: {
+    name: 'star',
+    color: 'success',
+  },
+};
+
+export const SizeSmall: Story = {
+  args: {
+    name: 'home',
+    size: 'small',
+  },
+};
+
+export const SizeDefault: Story = {
+  args: {
+    name: 'home',
+    size: 'default',
+  },
+};
+
+export const SizeMedium: Story = {
+  args: {
+    name: 'home',
+    size: 'medium',
+  },
+};
+
+export const SizeLarge: Story = {
+  args: {
+    name: 'home',
+    size: 'large',
+  },
+};
+
+export const Rotate90: Story = {
+  args: {
+    name: 'home',
+    rotate: 90,
+  },
+};
+
+export const Rotate180: Story = {
+  args: {
+    name: 'home',
+    rotate: 180,
+  },
+};
+
+export const Rotate270: Story = {
+  args: {
+    name: 'home',
+    rotate: 270,
   },
 };
